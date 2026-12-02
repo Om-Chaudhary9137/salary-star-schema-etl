@@ -92,7 +92,7 @@ salary_star_schema_etl/
 ### 1. Clone the Repository & Create Virtual Environment
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Om-Chaudhary9137/salary-star-schema-etl.git
 cd salary_star_schema_etl
 python -m venv .venv
 source .venv/bin/activate      # On Windows: .venv\Scripts\activate
